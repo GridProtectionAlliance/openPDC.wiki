@@ -10,7 +10,7 @@
 <table style="width: 100%; border-collapse: collapse; border: 0px solid gray; text-al">
 <tr>
 <td style="width: 25%; text-align:center;"><b><a href="http://www.gridprotectionalliance.org">Grid Protection Alliance</a></b></td>
-<td style="width: 25%; text-align:center;"><b><a href="https://github.com/GridProtectionAlliance/openPDC">openPDC Prooject on GitHub</a></b></td>
+<td style="width: 25%; text-align:center;"><b><a href="https://github.com/GridProtectionAlliance/openPDC">openPDC Project on GitHub</a></b></td>
 <td style="width: 25%; text-align:center;"><b><a href="https://github.com/ajstadlin/openPDC_Wiki/blob/master/gmd/openPDC/Documentation/openPDC_Home.md">openPDC Wiki Home</a></b></td>
 <td style="width: 25%; text-align:center;"><b><a href="https://github.com/ajstadlin/openPDC_Wiki/blob/master/gmd/openPDC/Documentation/openPDC_Documentation_Home.md">Documentation</a></b></td>
 </tr>
