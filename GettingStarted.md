@@ -49,7 +49,7 @@ This guide is intended to aid in building the openPDC software and setting it up
 This section goes over how to setup the openPDC and related components using the installers. The first thing you will need to do is download and extract the installers. For this you have two options:
 
 1.  Install from the current release build:
-    1.  Go to the [openPDC Home Page](Home) and select The **Downloads** tab.
+    1.  Go to the [openPDC releases page](Home) and select The **Downloads** tab.
     2.  Under "Recommended Download", click on the link labeled "openPDCSetup.zip".
     3.  Click "I Agree".
     4.  Download and extract the installers to a directory of your choice.
