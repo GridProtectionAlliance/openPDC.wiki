@@ -14,7 +14,6 @@ This guide is intended to aid in building the openPDC software and setting it up
 
 -  [Install openPDC with the installers](#install-openpdc-with-the-installers)
 -  [Manually set up the database](#manually-set-up-the-database)
-    -   [Setting up an Access database](#setting-up-an-access-database)
     -   [Setting up a SQL Server database](#setting-up-a-sql-server-database)
     -   [Setting up a MySQL database](#setting-up-a-mysql-database)
     -   [Modifying the configuration file](#modifying-the-configuration-file)
@@ -49,10 +48,9 @@ This guide is intended to aid in building the openPDC software and setting it up
 This section goes over how to setup the openPDC and related components using the installers. The first thing you will need to do is download and extract the installers. For this you have two options:
 
 1.  Install from the current release build:
-    1.  Go to the [openPDC releases page](Home) and select The **Downloads** tab.
-    2.  Under "Recommended Download", click on the link labeled "openPDCSetup.zip".
-    3.  Click "I Agree".
-    4.  Download and extract the installers to a directory of your choice.
+    1.  Go to the [openPDC releases page](https://github.com/GridProtectionAlliance/openPDC/releases).
+    2.  Under "Downloads", click on the link labeled "Synchrophasor.Installs.zip".
+    3.  Download and extract the installers to a directory of your choice.
 
 2.  An alternative is to install from the [Nightly Builds](NightlyBuilds)
 
@@ -66,23 +64,9 @@ Once you have extracted the downloaded file, you can install the following progr
 |---|---|---|
 | openPDC | openPDCSetup.exe | The main application installed as a Windows service. |
 | openPDC Manager   | openPDCSetup.exe | Graphics application used to help configure openPDC |
-
-**[Nightly Builds](NightlyBuilds) Installers** - These may vary with each build
-
-| Program | Installer | Description |
-|---|---|---|
-| openPDC  | openPDCSetup.msi / openPDCSetup64.msi | The main application installed as a Windows service.    |
 | PMU Connection TesterSetup | PMUConnectionTesterSetup.msi / PMUConnectionTesterSetup64.msi | PMU Connection Tester Application |
-| openPDC Manager (Web) | openPDCManagerWebSetup.msi | Web application used to help configure openPDC |
-| openPDC Manager Services (Web)    | openPDCManagerServicesSetup.msi     | Web services used to help configure openPDC |
 
-The web based openPDCManager is not included in openPDCSetup v1.2 and later releases.  For the web based openPDCManager installers refer to the previous openPDC v1.1 release in the Synchrophasors.zip download.  If you are installing the web based openPDC Manager, you will need to change the configuration file as described on the [Frequently Asked Questions](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/FAQ.md#openpdcmanager_installer) page.
-
-| Web Program | Installers | Description |
-|---|---|---|
-| openPDC Manager    | openPDCManagerWebSetup.msi / openPDCManagerServicesSetup.msi     | Silverlight application used to help configure openPDC. Needs IIS 4.0 or later to be installed. |
-
-The openPDC installer will automatically launch the database setup utility during the installation. Please note that the Access database will only work on 32-bit installations. If the database setup utility fails to install your database, your openPDC installation will not fail. You can run the database setup utility again once your installation has finished.
+The openPDC installer will automatically launch the database setup utility during the installation. If the database setup utility fails to install your database, your openPDC installation will not fail. You can run the database setup utility again once your installation has finished.
 
 If the database setup utility has successfully installed your database, you can skip ahead to [Running the openPDC](#running-the-openpdc). Otherwise, you will need to run the database setup utility again or go to [Manually set up the database](#manually-set-up-the-database).
 
@@ -144,14 +128,6 @@ Click next to install the PMU Connection Tester. Follow the directions and selec
 --------------------------------
 
 The following subsections will instruct you on setting up [Access](#setting-up-an-access-database), [SQL Server](#setting-up-a-sql-server-database), and [MySQL](#setting-up-a-mysql-database) databases. You only need to set up one of these in order to run the openPDC.
-
-### Setting up an Access database
-**Note**: Access is not recommended for use in production, but is considered to be a good option for development purposes.
-1.  If you used the installers, navigate to the [installation directory](#installation-directory) and go to "Database Scripts\\Access". Otherwise, navigate to `SOURCEDIR\Synchrophasor\Current Version\Source\Data\Access` (SOURCEDIR is the directory where you extracted the openPDC source code files).
-2.  Copy the file "openPDC-SampleDataSet.mdb" to your [installation directory](#installation-directory).
-3.  Rename the copy to "openPDC.mdb".
-
-If you haven't configured the openPDC to use another type of database since you built it, you can skip ahead to [Run openPDC](#running-the-openpdc). Otherwise, you will need to skip ahead to [modify the configuration file](#modifying-the-configuration-file).
 
 ### Setting up a SQL Server database
 
