@@ -127,7 +127,7 @@ Click next to install the PMU Connection Tester. Follow the directions and selec
 ## Manually set up the database
 --------------------------------
 
-The following subsections will instruct you on setting up [Access](#setting-up-an-access-database), [SQL Server](#setting-up-a-sql-server-database), and [MySQL](#setting-up-a-mysql-database) databases. You only need to set up one of these in order to run the openPDC.
+The following subsections will instruct you on setting up [SQL Server](#setting-up-a-sql-server-database) and [MySQL](#setting-up-a-mysql-database) databases. You only need to set up one of these in order to run the openPDC.
 
 ### Setting up a SQL Server database
 
@@ -166,7 +166,6 @@ This table contains the values for the settings in the configuration file that y
 
 | Database | \[ConnectionString\] | \[DataProviderString\] | Notes |
 |----------|----------------------|------------------------|-------|
-| Access | Provider=Microsoft.Jet.OLEDB.4.0; Data Source=openPDC.mdb | AssemblyName={System.Data, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089}; ConnectionType=System.Data.OleDb.OleDbConnection; AdapterType=System.Data.OleDb.OleDbDataAdapter | none |
 | SQL Server | Data Source=*serverName*; Initial Catalog=openPDC; User Id=*username*; Password=*password* | AssemblyName={System.Data, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089}; ConnectionType=System.Data.SqlClient.SqlConnection; AdapterType=System.Data.SqlClient.SqlDataAdapter | Replace *serverName* with the name of your database server, *username* with your username, and *password* with your password. |
 | MySQL | Server=*serverName*; Database=openPDC; Uid=*username*; Pwd=*password* | AssemblyName={MySql.Data, Version=6.2.4.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d}; ConnectionType=MySql.Data.MySqlClient.MySqlConnection; AdapterType=MySql.Data.MySqlClient.MySqlDataAdapter | Replace *serverName* with the name of your database server, *username* with your username, and *password* with your password. Additionally, [install MySQL Connector Net](http://dev.mysql.com/downloads/connector/net/6.2.html) if you haven't already. You may also need to modify the Version key in the data provider string depending on your version of MySQL Connector Net. |
 
@@ -192,8 +191,6 @@ You will need to modify the value property of the following settings using the v
 ### Fix the configuration settings
 
 If you installed the openPDC using [the openPDC installers](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/Getting_Started.md#openpdc_installers), you may need to fix some configuration settings.
-
--  If you are using the built-in Access database, you may need to change the connection strings in the configuration file to `Provider=Microsoft.Jet.OLEDB.4.0; Data Source=C:\Program Files\openPDC\openPDC.mdb` (changing Data Source to an absolute path).
 
 ### Encrypt the configuration settings
 
