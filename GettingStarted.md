@@ -43,7 +43,6 @@ This guide is intended to aid in building the openPDC software and setting it up
 ------------------------------------------------------------------------
 
 ## Install openPDC with the installers
----------------------------------------
 
 This section goes over how to setup the openPDC and related components using the installers. The first thing you will need to do is download and extract the installers. For this you have two options:
 
@@ -125,7 +124,6 @@ Click next to install the PMU Connection Tester. Follow the directions and selec
 ------------------------------------------------------------------------
 
 ## Manually set up the database
---------------------------------
 
 The following subsections will instruct you on setting up [SQL Server](#setting-up-a-sql-server-database) and [MySQL](#setting-up-a-mysql-database) databases. You only need to set up one of these in order to run the openPDC.
 
@@ -217,7 +215,6 @@ You may have noticed that you stored your password directly in the configuration
 ---
 
 ## Running the openPDC
----
 
 If you installed the openPDC using [the openPDC installers](#install-openpdc-with-the-installers), follow these steps.
 
@@ -240,7 +237,6 @@ If you built the openPDC from source, you can run it as an application by naviga
 ------------------------------------------------------------------------
 
 ## Using the openPDC console
------------------------------
 
 You can use the openPDC console to monitor the status of connections, configurations, errors, general statistics, and many other things.
 If you installed the openPDC using [the openPDC installers](#install-openpdc-with-the-installers), you can run the console using the executable found in your [installation directory](#installation-directory) (and there should also be a shortcut in your Start menu). If you built it from source, the console should appear as soon as you begin running the openPDC application. Once the openPDC is ready, you can begin issuing commands through the console.
@@ -281,7 +277,6 @@ The **connect** and **disconnect** commands are somewhat self-explanatory. These
 ---
 
 ## Running the PMU Connection Tester
----
 
 The PMU Connection Tester can be used to verify that the data stream from any known phasor measurement device is being received.
 If you are running the openPDC in Debug mode, you can run this application by right-clicking "PMU Connection Tester" in the Solution Explorer view and going to "Debug &gt; Start new instance". You may need to redisplay the Solution Explorer view by going to "View &gt; Solution Explorer" in the toolbar.
@@ -336,14 +331,12 @@ The following images show the PMU Connection Tester windows populated with the c
 ---
 
 ## Configuring openPDC security
----
 
 In the latest version, security is enabled by default. See [Remote Console Security](RemoteConsoleSecurity.md) for more information.
 
 ---
 
 ## Using the in-process historian adapter
----
 
 The in-process historian adapter optionally allows for the metadata and the time-series data stored in the local archive to be accessed via REST web services. The openPDC by default has both the metadata and time-series web services enabled, and they can be accessed at `http://localhost:6151/historian` and `http://localhost:6152/historian` URLs respectively. See below for a brief description of the REST API for these web services:
 **Note**: The format in which data is returned by these web services depend on the format specified at the end of all the URLs below. The formats currently supported by these web services are XML and JSON.
@@ -371,7 +364,6 @@ Returns historic time series data for the measurement IDs specified in the range
 ---
 
 ## Configuring a Connection String
----
 
 This section contains information about how to configure the connection string for the MultiProtocolFrameParser. The connection string can be found on lines 29-31 of the code snippet from the [Device to Data in 5 easy steps](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/Developers_Device_to_Data.md) page and also in the Device table of the openPDC database. The first step to configuring your connection string is to determine which transport protocol you're using and change the value of the transportProtocol key accordingly. The following subsections detail the keys that are specific to each transport protocol. The possible values for the transportProtocol key are [file](#file), [tcp](#tcp), [udp](#udp), and [serial](#serial).
 
@@ -412,7 +404,6 @@ The following is an example connection string using the serial transport protoco
 ---
 
 ## Installation directory
----
 
 If you installed the openPDC using [the openPDC installers](#install-openpdc-with-the-installers) the default installation directory can be found at the following location.
 `\Program Files\openPDC`
