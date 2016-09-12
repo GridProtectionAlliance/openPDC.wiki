@@ -1,12 +1,9 @@
 [![The Open Source Phasor Data Concentrator](https://raw.githubusercontent.com/GridProtectionAlliance/openPDC/master/Source/Documentation/wiki/openPDC_Logo.png)](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/openPDC_Home.md)
 
----
 
 |   |   |   |   |
 |---|---|---|---|
 | **[Grid Protection Alliance](http://www.gridprotectionalliance.org)** | **[openPDC Project on GitHub](https://github.com/GridProtectionAlliance/openPDC)** | **[openPDC Wiki Home](Home)** | **[Documentation](Documentation)** |
-
----
 
 # Getting Started with openPDC
 
