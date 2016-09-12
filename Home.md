@@ -1,12 +1,9 @@
-[![The Open Source Phasor Data Concentrator](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/openPDC_Logo.png)](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/openPDC_Home.md)
+[![The Open Source Phasor Data Concentrator](https://raw.githubusercontent.com/GridProtectionAlliance/openPDC/master/Source/Documentation/wiki/openPDC_Logo.png)](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/openPDC_Home.md)
 
-------------------------------------------------------------------------
 
 |   |   |   |   |
 |---|---|---|---|
-| **[Grid Protection Alliance](http://www.gridprotectionalliance.org)** | **[openPDC Project on GitHub](https://github.com/GridProtectionAlliance/openPDC)** | **[openPDC Wiki Home](https://github.com/GridProtectionAlliance/openPDC/wiki)** | **[Documentation](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/openPDC_Documentation_Home.md)** |
-
-------------------------------------------------------------------------
+| **[Grid Protection Alliance](http://www.gridprotectionalliance.org)** | **[openPDC Project on GitHub](https://github.com/GridProtectionAlliance/openPDC)** | **[openPDC Wiki Home](Home)** | **[Documentation](Documentation)** |
 
 **Quick Links**
 
@@ -20,8 +17,7 @@
 
 ![](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/files/collage_3.jpg)
 
-News** **
----
+## News
 
 **August 7, 2015** Want to build your own application like the openPDC? Or, maybe you have built an action adapter that runs in the openPDC and you want to host the adapter inside of a stand-alone application with your own custom install package and manager application that is specific to your adapter. Check out [Project Alpha](https://www.gridprotectionalliance.org/projectAlpha.asp "Check out Project Alpha!") - a complete software application template that includes [everything you need](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/GPA/files/tsl-components-2015.pdf "GSF TSL Components") to build and deploy your adapter based application that uses the [Grid Solution Framework](https://www.gridprotectionalliance.org/technology.asp#GSF "Grid Solution Framework") [Time-series Library](https://www.gridprotectionalliance.org/technology.asp#TSL "Time-series Library").
 
