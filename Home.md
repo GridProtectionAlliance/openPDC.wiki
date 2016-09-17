@@ -6,7 +6,7 @@
 
 **Quick Links**
 
-[openPDC Brochure](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/GPA/files/brochure20.pdf "openPDC Brochure") -- [About the openPDC](https://www.gridprotectionalliance.org/products.asp#PDC "About the openPDC") -- [Commercial Extensions](Extensions)
+[openPDC Brochure](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/GPA/files/brochure20.pdf "openPDC Brochure") -- [About the openPDC](https://www.gridprotectionalliance.org/products.asp#PDC "About the openPDC") -- [Commercial Extensions](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Extensions.md)
 
 [Community Involvement](#community-involvement) -- [Code Blog](CodeBlogDevelopers) -- [Nightly Builds](https://www.gridprotectionalliance.org/nightlybuilds.asp "GPA Nightly Builds") -- [Attributions](#attributions)
 
