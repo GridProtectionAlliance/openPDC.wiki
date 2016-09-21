@@ -15,10 +15,10 @@ The default IP stack for most new Windows systems is IPv6, this means all connec
     -  [Overview of the openPDC Management System](IntroducingTheOpenPDCManager)
     -  [How to Use the openPDC Manager](OpenPDCManagerConfiguration)
     -  [Default openPDC Ports](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/FAQ.files/Default_openPDC_Ports.rtf "Default openPDC Ports")
-    -  [Running openPDC on Linux / Mac](RunningOpenPDCOnLinuxAndMac) _**NEW**_
-    -  [Running openPDC on a Raspberry Pi](RunningOpenPDCOnARaspberryPi) _**NEW**_
-    -  [Data Quality Reporting Services](OpenPDCDataQualityReports) _**NEW**_
-    -  [Custom Point Tag Naming Convention](CustomPointTagNamingConvention) _**NEW**_
+    -  [Running openPDC on Linux / Mac](RunningOpenPDCOnLinuxAndMac) _**NEW**_
+    -  [Running openPDC on a Raspberry Pi](RunningOpenPDCOnARaspberryPi) _**NEW**_
+    -  [Data Quality Reporting Services](OpenPDCDataQualityReports) _**NEW**_
+    -  [Custom Point Tag Naming Convention](CustomPointTagNamingConvention) _**NEW**_
     -  [Enabling Security for Historian Web Services](EnablingSecurityForHistorianWebServices.md)
     -  [The GEP Subscription Tester](GEPSubscriptionTester.md)
     -  [Running the openPDC in Virtual Machine](RunningOpenPDCInVirtualMachine)
@@ -35,7 +35,7 @@ The default IP stack for most new Windows systems is IPv6, this means all connec
     -  [Adapter Connection String Syntax](ConnectionStrings)
     -  [openHistorian 1.0 Archive Size Calculator](https://docs.google.com/spreadsheet/ccc?key=0AsRzeFw8l0JLdDNjN3hscml2ZV9SWVZGOS1jT0lqOWc&usp=sharing) ++ [Archived XLSX](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Use_and_Configuration_Guides.files/Archive_Sizing_Spreadsheet_473120.xlsx)
     -  [Distributed Historian Setup Notes](HistorianDistributionNotes)
-    -  [Automated Archive Data Recovery Operation](AutomatedArchiveDataRecoveryOperation)  (a.k.a. Missing Data Gap Filling)
+    -  [Automated Archive Data Recovery Operation](AutomatedArchiveDataRecoveryOperation)  (a.k.a. Missing Data Gap Filling)
     -  [Automated Connection Failover Operation](AutomatedConnectionFailover.md)
     -  [Adjusting Output Stream Labels to Meet ISO Naming Standard](AdjustingOutputStreamLabelsToMeetISONamingConvention)
     -  [PMU Connection Tester](http://pmuconnectiontester.codeplex.com/documentation) (accessed via host site)
@@ -70,10 +70,10 @@ The most recent system API help and documentation can be downloaded from the [Ni
 
 ---
 
-Last edited May 29, 2015 4:39:56 PM by [ritchiecarroll](https://github.com/ritchiecarroll), version 97
-
-Migrated from [CodePlex](http://openpdc.codeplex.com/documentation) Oct 5, 2015 by [ajs](https://github.com/ajstadlin)
+- Sep 12, 2016 HTML to Markdown by [chefsteph9](https://github.com/chefsteph9)
+- Oct 5, 2015 Migrated from [CodePlex](http://openpdc.codeplex.com/documentation) by [ajs](https://github.com/ajstadlin)
+- May 29, 2015 4:39 PM Last edited by [ritchiecarroll](https://github.com/ritchiecarroll), version 97
 
 ---
 
-Copyright 2015 [Grid Protection Alliance](http://www.gridprotectionalliance.org)
+Copyright 2016 [Grid Protection Alliance](http://www.gridprotectionalliance.org)
