@@ -1,13 +1,12 @@
 [![The Open Source Phasor Data Concentrator](https://raw.githubusercontent.com/GridProtectionAlliance/openPDC/master/Source/Documentation/wiki/openPDC_Logo.png)](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/openPDC_Home.md)
 
-
 |   |   |   |   |
 |---|---|---|---|
 | **[Grid Protection Alliance](http://www.gridprotectionalliance.org)** | **[openPDC Project on GitHub](https://github.com/GridProtectionAlliance/openPDC)** | **[openPDC Wiki Home](Home)** | **[Documentation](Documentation)** |
 
 ##### Note on IPv4 vs IPv6 in the openPDC:
 
-The default IP stack for most new Windows systems is IPv6, this means all connections will default to IPv6 unless otherwise specified. If you want the openPDC to use IPv4, the server and client connections can be configured to use the IPv4 stack by specifying “; interface=0.0.0.0” in the relevant configuration settings and connection strings. The interface setting is used to specify the IP address of the network interface controller (NIC) to use for the connection – an IP of zero means that the default NIC should be used for the connection; the format of the interface IP setting determines the IP stack version, i.e., IPv4 or IPv6, to use for the connection, for example, to force use of IPv6 you would use “; interface=::0”.
+The default IP stack for most new Windows systems is IPv6, this means all connections will default to IPv6 unless otherwise specified. If you want the openPDC to use IPv4, the server and client connections can be configured to use the IPv4 stack by specifying “;interface=0.0.0.0” in the relevant configuration settings and connection strings. The interface setting is used to specify the IP address of the network interface controller (NIC) to use for the connection – an IP of zero means that the default NIC should be used for the connection; the format of the interface IP setting determines the IP stack version, i.e., IPv4 or IPv6, to use for the connection, for example, to force use of IPv6 you would use “;interface=::0”.
 
 -  User's Documentation
     -  [Getting Started](GettingStarted)
@@ -71,8 +70,9 @@ The most recent system API help and documentation can be downloaded from the [Ni
 
 ---
 
-Last edited <span class="smartDate" title="5/29/2015 4:39:56 PM" localtimeticks="1432942796">May 29, 2015 at 4:39 PM</span> by <a href="https://github.com/ritchiecarroll" id="wikiEditByLink">ritchiecarroll</a>, version 97
-Migrated from [CodePlex](http://openpdc.codeplex.com/documentation) Oct 5, 2015 by <a href="https://github.com/ajstadlin" id="wikiEditByLink">ajs</a>
+Last edited May 29, 2015 4:39:56 PM by [ritchiecarroll](https://github.com/ritchiecarroll), version 97
+
+Migrated from [CodePlex](http://openpdc.codeplex.com/documentation) Oct 5, 2015 by [ajs](https://github.com/ajstadlin)
 
 ---
 
