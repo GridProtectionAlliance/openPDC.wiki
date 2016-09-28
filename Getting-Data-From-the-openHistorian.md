@@ -1,5 +1,3 @@
-# Getting Data From the openHistorian
-
 ## Prerequisites:
 * Software to modify a database.
 * Recent version of the openHistorian.
