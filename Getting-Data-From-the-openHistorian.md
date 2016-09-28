@@ -1,6 +1,8 @@
+If you've ever wanted to stream data from the openHistorian into the openPDC, now you can. Just follow the steps below.
+
 ## Prerequisites:
 * Software to modify a database.
-* Recent version of the openHistorian.
+* The openHistorian version 2.0.392 or newer.
 
 ## Procedure
 1. Run the openHistorian configuration setup utility.
