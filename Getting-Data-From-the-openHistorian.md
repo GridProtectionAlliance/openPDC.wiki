@@ -18,6 +18,7 @@ If you've ever wanted to stream data from the openHistorian into the openPDC, no
   * GSF.Historian.dll
   * GSF.SortedTreeStore.dll
   * HistorianAdapters.dll
+  * openHistorian.Adapters.dll
   * openHistorianCore.dll
 * In the openHistorian Manager:
   * Go to Inputs > Browse Input Devices.
