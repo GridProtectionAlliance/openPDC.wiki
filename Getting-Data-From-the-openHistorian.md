@@ -25,6 +25,8 @@ If you've ever wanted to stream data from the openHistorian into the openPDC, no
   * Select the input you want.
   * Change the protocol to "Virtual Device"
   * Click Save.
+  * Go to Outputs > Historian Instances
+  * Make sure that in the connection string, the ArchiveDirectory and WorkingDirectory point to your archive file location.
 * Copy the openHistorian database.
 * Start the openPDC Configuration Setup Utility and follow the same procedure as step 1, linking to the copy of the openHistorian database.
 * In the openPDC Manager:
