@@ -27,8 +27,8 @@ If you've ever wanted to stream data from the openHistorian into the openPDC, no
   * Click Save.
   * Go to Outputs > Historian Instances
   * Make sure that in the connection string, the ArchiveDirectory and WorkingDirectory point to your archive file location.
-* Copy the openHistorian database.
-* Start the openPDC Configuration Setup Utility and follow the same procedure as step 1, linking to the copy of the openHistorian database.
+* Copy the openHistorian database and rename it to openPDC.
+* Start the openPDC Configuration Setup Utility and follow the same procedure as step 1, linking to the copy of the openHistorian database which you renamed to openPDC in the previous step.
 * In the openPDC Manager:
   1. Go to System > Manage Nodes.
     * Under settings subtract 10 from each port.
@@ -40,7 +40,8 @@ If you've ever wanted to stream data from the openHistorian into the openPDC, no
     * Save.
 * Close the openPDC Manager and stop the openPDC Service.
 * In your database editor:
-  1. Find the CustomInputAdapter table.
+  1. Open the openPDC database file. 
+  * Find the CustomInputAdapter table.
   * Find the custom input adapter created in step 6.
   * Change the TypeName to: `openHistorian.Adapters.LocalInputAdapter`
   * Change the AssemblyName to: `openHistorian.Adapters.dll`
