@@ -15,9 +15,7 @@ If you've ever wanted to stream data from the openHistorian into the openPDC, no
   * Finish
 * Copy these files from the openHistorian install folder to the openPDC install folder:
   * crypto.dll
-  * GSF.Historian.dll
   * GSF.SortedTreeStore.dll
-  * HistorianAdapters.dll
   * openHistorian.Adapters.dll
   * openHistorianCore.dll
 * In the openHistorian Manager:
