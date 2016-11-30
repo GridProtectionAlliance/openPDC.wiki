@@ -34,7 +34,7 @@ If you've ever wanted to stream data from the openHistorian into the openPDC, no
   * Go to Inputs > Manage Custom Inputs.
     * Name your custom input.
     * Use any type.
-    * Use this connection string: `InstanceName=PPA; AutoRepeat=True; OutputMeasurements=FILTER ActiveMeasurements WHERE Internal <> 0; SimulateTimestamp=True; StartTimeConstraint=2016-09-01 00:00:00.000; StopTimeConstraint=2016-09-03 00:00:00.000; PublicationInterval=33333; ProcessInterval=33`
+    * Use this connection string: `InstanceName=PPA; AutoRepeat=True; OutputMeasurements=FILTER ActiveMeasurements WHERE Internal <> 0; SimulateTimestamp=True; StartTimeConstraint=2016-09-01 00:00:00.000; StopTimeConstraint=2016-09-03 00:00:00.000; PublicationInterval=33333; ProcessInterval=33` replacing the values for `StartTimeConstraint` and `StopTimeConstraint` with the start and end times of the data you have.
     * Save.
 * Close the openPDC Manager and stop the openPDC Service.
 * In your database editor:
