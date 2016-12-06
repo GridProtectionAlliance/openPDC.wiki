@@ -1,4 +1,4 @@
-* [Validating F-NET Device ID](validating-f-net-device-id) Proper configuration for an F-NET input device so that it can be successfully added to an IEEE C37.118 output stream
+* [Validating F-NET Device ID:](validating-f-net-device-id) Proper configuration for an F-NET input device so that it can be successfully added to an IEEE C37.118 output stream
 
 ## Validating F-Net Device ID
 It is possible to configure an F-NET input device so that it can be added to an IEEE C37.118 output stream as long as your F-NET device is properly receiving data within openPDC. If you go to Monitoring / Graph Measurements inside the openPDC Manager and can’t see data, F-NET device is not “mapped” properly.  
