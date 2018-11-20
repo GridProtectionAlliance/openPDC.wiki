@@ -2,14 +2,14 @@
 
 |   |   |   |   |
 |---|---|---|---|
-| **[Grid Protection Alliance](http://www.gridprotectionalliance.org)** | **[openPDC Project on GitHub](https://github.com/GridProtectionAlliance/openPDC)** | **[openPDC Wiki Home](Home)** | **[Documentation](Documentation)** |
+| **[Grid Protection Alliance](http://www.gridprotectionalliance.org)** | **[openPDC Project on GitHub](https://github.com/GridProtectionAlliance/openPDC)** | **[openPDC Wiki Home](https://github.com/GridProtectionAlliance/openPDC/wiki)** | **[Documentation](.)** |
 
 ##### Note on IPv4 vs IPv6 in the openPDC:
 
 The default IP stack for most new Windows systems is IPv6, this means all connections will default to IPv6 unless otherwise specified. If you want the openPDC to use IPv4, the server and client connections can be configured to use the IPv4 stack by specifying “;interface=0.0.0.0” in the relevant configuration settings and connection strings. The interface setting is used to specify the IP address of the network interface controller (NIC) to use for the connection – an IP of zero means that the default NIC should be used for the connection; the format of the interface IP setting determines the IP stack version, i.e., IPv4 or IPv6, to use for the connection, for example, to force use of IPv6 you would use “;interface=::0”.
 
 -  User's Documentation
-    -  [Getting Started](GettingStarted)
+    -  [Getting Started](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/Getting_Started.md)
     -  [Frequently Asked Questions](FAQ)
     -  [Use and Configuration Guides](UseAndConfigurationGuides)
     -  [Overview of the openPDC Management System](IntroducingTheOpenPDCManager)
