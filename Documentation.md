@@ -28,7 +28,7 @@ The default IP stack for most new Windows systems is IPv6, this means all connec
     -  [Remote Console Security](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Remote_Console_Security.md)
     -  [Help Me Choose Diagrams](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Help_Me_Choose_Diagrams.md)
     -  [Configuration File Settings](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Config_File.md)
-    -  [Setting for Uniform CPU Utilization](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Config_File.md)
+    -  [Setting for Uniform CPU Utilization](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Settings_for_Uniform_CPU_Utilization.md)
     -  [openPDC Console Commands to Adjust Configuration Settings](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Configuration_Commands.md)
     -  [openPDC OSI-PI Adapters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/OSI-PI_Adapters.md)
     -  [Data Quality Monitoring Adapters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Data_Quality_Monitoring.md)
