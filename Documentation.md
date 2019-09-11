@@ -59,7 +59,7 @@ The default IP stack for most new Windows systems is IPv6, this means all connec
 
 **Note:** you can get a quick optimization of the openPDC run-time assemblies by using the .NET native image cache NGen.
 
-The most recent system API help and documentation can be downloaded from the [Nightly Builds](NightlyBuilds) - it's included with the binaries. This help can be used as standalone, compiled help files (.chm) or can be directly [integrated within Visual Studio](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Getting_Started.md). We have also made our help system available online: [Synchrophasor Protocol Classes Documentation](https://www.gridprotectionalliance.org/NightlyBuilds/GridSolutionsFramework/Help/)
+The most recent system API help and documentation can be downloaded from the [Nightly Builds](https://www.gridprotectionalliance.org/NightlyBuilds/) - it's included with the binaries. This help can be used as standalone, compiled help files (.chm) or can be directly [integrated within Visual Studio](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Getting_Started.md). We have also made our help system available online: [Synchrophasor Protocol Classes Documentation](https://www.gridprotectionalliance.org/NightlyBuilds/GridSolutionsFramework/Help/)
 
 ---
 
