@@ -16,7 +16,7 @@ The default IP stack for most new Windows systems is IPv6, this means all connec
     -  [How to Use the openPDC Manager](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/openPDC_Manager_Configuration.md)
     -  [Default openPDC Ports](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Default_openPDC_Ports.md)
     -  [Running openPDC on Linux / Mac](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Running_openPDC_on_Linux_and_Mac.md)
-    -  [Running openPDC on a Raspberry Pi](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Running_openPDC_on_a_RaspberryPi.md)
+    -  [Running openPDC on a Raspberry Pi](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Running_openPDC_on_a_Raspberry_Pi.md)
     -  [Data Quality Reporting Services](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/openPDC_Data_QualityReports.md)
     -  [Custom Point Tag Naming Convention](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Custom_Point_Tag_Naming_Convention.md)
     -  [Enabling Security for Historian Web Services](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Enabling_Security_for_Historian_Web_Services.md)
