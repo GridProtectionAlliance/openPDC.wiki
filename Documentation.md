@@ -10,63 +10,56 @@ The default IP stack for most new Windows systems is IPv6, this means all connec
 
 -  User's Documentation
     -  [Getting Started](https://github.com/GridProtectionAlliance/openPDC/tree/master/Source/Documentation/wiki/Getting_Started.md)
-    -  [Frequently Asked Questions](FAQ)
-    -  [Use and Configuration Guides](UseAndConfigurationGuides)
-    -  [Overview of the openPDC Management System](IntroducingTheOpenPDCManager)
-    -  [How to Use the openPDC Manager](OpenPDCManagerConfiguration)
+    -  [Frequently Asked Questions](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/FAQ.md)
+    -  [Use and Configuration Guides](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Use_and_Configuration_Guides.md)
+    -  [Overview of the openPDC Management System](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Introducing_the_openPDC_Manager.md)
+    -  [How to Use the openPDC Manager](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/openPDC_Manager_Configuration.md)
     -  [Default openPDC Ports](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/FAQ.files/Default_openPDC_Ports.rtf "Default openPDC Ports")
-    -  [Running openPDC on Linux / Mac](RunningOpenPDCOnLinuxAndMac) _**NEW**_
-    -  [Running openPDC on a Raspberry Pi](RunningOpenPDCOnARaspberryPi) _**NEW**_
-    -  [Data Quality Reporting Services](OpenPDCDataQualityReports) _**NEW**_
-    -  [Custom Point Tag Naming Convention](CustomPointTagNamingConvention) _**NEW**_
-    -  [Enabling Security for Historian Web Services](EnablingSecurityForHistorianWebServices.md)
-    -  [The GEP Subscription Tester](GEPSubscriptionTester.md)
-    -  [Running the openPDC in Virtual Machine](RunningOpenPDCInVirtualMachine)
-    -  [Moving Historian to Another Location](MoveLocalHistorianToAnotherFolder)
-    -  [Using a "Gateway Style Connection" between openPDCs and/or openPGs](UsingAGatewayStyleConnectionBetweenOpenPDCsAndForOpenPGs)
-    -  [Controlling UDP data loss](ControllingUDPDataLoss)
-    -  [Remote Console Security](RemoteConsoleSecurity)
-    -  [Help Me Choose Diagrams](HelpMeChooseDiagrams)
-    -  [Configuration File Settings](ConfigFile)
-    -  [Setting for Uniform CPU Utilization](SettingsForUniformCPUUtilization)
-    -  [openPDC Console Commands to Adjust Configuration Settings](ConfigurationCommands)
-    -  [openPDC OSI-PI Adapters](OSI-PIAdapters) _**UPDATED**_
-    -  [Data Quality Monitoring Adapters](DataQualityMonitoring)
-    -  [Adapter Connection String Syntax](ConnectionStrings)
+    -  [Running openPDC on Linux / Mac](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Running_openPDC_on_Linux_and_Mac.md)
+    -  [Running openPDC on a Raspberry Pi](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Running_openPDC_on_a_RaspberryPi.md)
+    -  [Data Quality Reporting Services](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/openPDC_Data_QualityReports.md)
+    -  [Custom Point Tag Naming Convention](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Custom_Point_Tag_Naming_Convention.md)
+    -  [Enabling Security for Historian Web Services](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Enabling_Security_for_Historian_Web_Services.md)
+    -  [The GEP Subscription Tester](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/GEP_Subscription_Tester.md)
+    -  [Running the openPDC in Virtual Machine](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Running_openPDC_in_Virtual_Machine.md)
+    -  [Moving Historian to Another Location](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Move_Local_Historian_to_Another_Folder.md)
+    -  [Using a "Gateway Style Connection" between openPDCs and/or openPGs](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Using_a_Gateway_Style_Connection_between_openPDCs_and_for_openPGs.md)
+    -  [Controlling UDP data loss](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Controlling_UDP_Data_Loss.md)
+    -  [Remote Console Security](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Remote_Console_Security.md)
+    -  [Help Me Choose Diagrams](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Help_Me_Choose_Diagrams.md)
+    -  [Configuration File Settings](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Config_File.md)
+    -  [Setting for Uniform CPU Utilization](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Config_File.md)
+    -  [openPDC Console Commands to Adjust Configuration Settings](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Configuration_Commands.md)
+    -  [openPDC OSI-PI Adapters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/OSI-PI_Adapters.md)
+    -  [Data Quality Monitoring Adapters](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Data_Quality_Monitoring.md)
+    -  [Adapter Connection String Syntax](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Connection_Strings.md)
     -  [openHistorian 1.0 Archive Size Calculator](https://docs.google.com/spreadsheet/ccc?key=0AsRzeFw8l0JLdDNjN3hscml2ZV9SWVZGOS1jT0lqOWc&usp=sharing) ++ [Archived XLSX](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Use_and_Configuration_Guides.files/Archive_Sizing_Spreadsheet_473120.xlsx)
-    -  [Distributed Historian Setup Notes](HistorianDistributionNotes)
-    -  [Automated Archive Data Recovery Operation](AutomatedArchiveDataRecoveryOperation)  (a.k.a. Missing Data Gap Filling)
-    -  [Automated Connection Failover Operation](AutomatedConnectionFailover.md)
-    -  [Adjusting Output Stream Labels to Meet ISO Naming Standard](AdjustingOutputStreamLabelsToMeetISONamingConvention)
-    -  [PMU Connection Tester](http://pmuconnectiontester.codeplex.com/documentation) (accessed via host site)
-    -  [How to Manually Configure the openPDC](ManualConfiguration)
-    -  [How to Bulk Apply line-to-line Sqrt(3) Adjustment to all Voltage Magnitudes](HowToBulkApplyLineToLineSqrt3AdjustmentToAllVoltageMagnitudes)
-    -  [Single Page Overview](openPDCOverview)
+    -  [Distributed Historian Setup Notes](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Historian_Distribution_Notes.md)
+    -  [Automated Archive Data Recovery Operation](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Automated_Archive_Data_Recovery_Operation.md)  (a.k.a. Missing Data Gap Filling)
+    -  [Automated Connection Failover Operation](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Automated_Connection_Failover.md)
+    -  [Adjusting Output Stream Labels to Meet ISO Naming Standard](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Adjusting_Output_Stream_Labels_to_Meet_ISO_Naming_Convention.md)
+    -  [PMU Connection Tester](https://github.com/GridProtectionAlliance/PMUConnectionTester) (accessed via host site)
+    -  [How to Manually Configure the openPDC](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Manual_Configuration.md)
+    -  [How to Bulk Apply line-to-line Sqrt(3) Adjustment to all Voltage Magnitudes](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/How_to_Bulk_Apply_line-to-line_Sqrt3_Adjustment_to_all_Voltage_Magnitudes.md)
+    -  [Single Page Overview](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/openPDC_Overview.md)
 -  Developer's Documentation
-    -  [Getting Started](DevelopersGettingStarted)
-    -  [Frequently Asked Questions](DevelopersFrequentlyAskedQuestions)
-    -  [Build the openPDC Manager](DevelopersBuildTheOpenPDCManager)
-    -  [Data Access Options for the openPDC](DevelopersDataAccessOptions)
-    -  [Device to Data in 5 Easy Steps](DevelopersDeviceToDataIn5EasySteps)
-    -  [High-level Code Structure and Class Relationships](DevelopersAboutTheCode)
-    -  [How to Create a Custom Adapter](DevelopersCustomAdapters)
-    -  [Two Custom Adapter Examples](DevelopersTwoCustomAdapterExamples)
-    -  [Multiple Adapter Synchronization](DevelopersMultipleAdapterSynchronization)
-    -  [Automated Phasor Tag Naming Convention](DevelopersAutomatedPhasorTagNamingConvention)
-    -  [About the Signal Reference Field](DevelopersAboutTheSignalReference)
-    -  [Processing openPDC data with Hadoop](DevelopersUsingHadoop)
-    -  [Code Change Notes](DevelopersCodeChangeNotes)
+    -  [Getting Started](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Getting_Started.md)
+    -  [Frequently Asked Questions](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Frequently_Asked_Questions.md)
+    -  [Build the openPDC Manager](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Build_the_openPDC_Manager.md)
+    -  [Data Access Options for the openPDC](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Data_Access_Options.md)
+    -  [Device to Data in 5 Easy Steps](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Device_to_Data_in_5_Easy_Steps.md)
+    -  [High-level Code Structure and Class Relationships](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_About_the_Code.md)
+    -  [How to Create a Custom Adapter](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Custom_Adapters.md)
+    -  [Two Custom Adapter Examples](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Two_Custom_Adapter_Examples.md)
+    -  [Multiple Adapter Synchronization](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Multiple_Adapter_Synchronization.md)
+    -  [Automated Phasor Tag Naming Convention](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Automated_Phasor_Tag_Naming_Convention.md)
+    -  [About the Signal Reference Field](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_About_the_Signal_Reference.md)
+    -  [Processing openPDC data with Hadoop](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Using_Hadoop.md)
+    -  [Code Change Notes](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Code_Change_Notes.md)
 
-**Note:** you can get a quick optimization of the openPDC run-time assemblies by using the .NET native image cache NGen. To apply these optimizations after the openPDC has been installed, run the following commands from an administrative console:
+**Note:** you can get a quick optimization of the openPDC run-time assemblies by using the .NET native image cache NGen.
 
--  ```CD "C:\\Program Files\\openPDC\\"```
--  ```C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\ngen install openPDC.exe```
--  ```C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\ngen install TVA.PhasorProtocols.dll```
--  ```C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\ngen install HistorianAdapters.dll```
--  ```C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\ngen install PowerCalculations.dll```
--  ```C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\ngen install ICCPExport.dll```
-
-The most recent system API help and documentation can be downloaded from the [Nightly Builds](NightlyBuilds) - it's included with the binaries. This help can be used as standalone, compiled help files (.chm) or can be directly [integrated within Visual Studio](DevelopersGettingStarted). We have also made our help system available online: [Synchrophasor Protocol Classes Documentation](http://www.gridsolutions.org/NightlyBuilds/openPDC/Help/)
+The most recent system API help and documentation can be downloaded from the [Nightly Builds](NightlyBuilds) - it's included with the binaries. This help can be used as standalone, compiled help files (.chm) or can be directly [integrated within Visual Studio](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Documentation/wiki/Developers_Getting_Started.md). We have also made our help system available online: [Synchrophasor Protocol Classes Documentation](https://www.gridprotectionalliance.org/NightlyBuilds/GridSolutionsFramework/Help/)
 
 ---
 
