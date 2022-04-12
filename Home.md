@@ -222,8 +222,12 @@ Attributions
 | Tim Yardley          | Erich Heine       |
 | Steven Chisholm      | Chuanlin Zhao     |
 | Barbara Motteler     | Vijay Sukhavasi   |
-
- 
+| Kevin D. Jones       | William Bernest   |
+| Christoph Lackner    | Stephen Jenks     |
+| Jeff Hyder           | QuocViet Le       |
+| Gavin Holder         | Ryan McCoy        |
+| Adam Crain           | Jeff Parker       |
+| Jeff H. Walker       | Dao Zhou          |
 
 ### Other Contributors
 
@@ -231,9 +235,9 @@ Attributions
 |---------------------|------------------|
 | Shyni John          | Jeffery Kinzer   |
 | Steven A. Lowe      | John H. Shugart  |
-| Tim M. Shults       |  Magdiel Lorenzo |
-| S. Danyelle Gilliam |                  |
-
+| Tim M. Shults       | Magdiel Lorenzo  |
+| S. Danyelle Gilliam | Song Zhang       |
+| Damjan Cvetko       | Pierre-Luc Foley |
  
 
 ### Special Thanks
